@@ -59,7 +59,7 @@ The training provided exposure to data science concepts, artificial intelligence
 - Technical Problem Solving
 - Practical Learning and Development
 
-📄 **Internship Certificate:** [View Certificate (PDF)](./internship-certificates/RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf)
+📄 **Internship Certificate:** [View Certificate (PDF)](./iGAP_Technologies_Python_Machine_Learning_Internship.pdf)
 
 ---
 
@@ -91,7 +91,7 @@ Gained practical exposure to Python development, web technologies, Machine Learn
 - Software Testing
 - Technical Problem Solving
 
-📄 **Internship Certificate:** [View Certificate (PDF)](./internship-certificates/iGAP_Technologies_Python_Machine_Learning_Internship.pdf)
+📄 **Internship Certificate:** [View Certificate (PDF)](./RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf)
 
 ---
 
