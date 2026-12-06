@@ -33,37 +33,7 @@ Passionate about programming, technology, problem-solving, and developing practi
 
 # 🏢 Internship & Industrial Training Experience
 
-## 🤖 1. Data Science & Artificial Intelligence Internship
-
-**Organization:** RacksonsIT Developers Private Limited
-
-- **Role:** Data Science & Artificial Intelligence Intern
-- **Type:** Industrial Training Internship
-- **Duration:** 01 June 2025 – 15 July 2025
-- **Certificate Date:** 15 July 2025
-- **Location:** Ichalkaranji, Maharashtra, India
-- **Domain:** Data Science & Artificial Intelligence
-
-### 📌 Internship Overview
-
-Successfully completed industrial training in Data Science and Artificial Intelligence at RacksonsIT Developers Private Limited.
-
-The training provided exposure to data science concepts, artificial intelligence fundamentals, data analysis, and practical technical problem-solving.
-
-### 🔍 Key Learning Areas
-
-- Data Science Fundamentals
-- Artificial Intelligence Concepts
-- Data Analysis
-- Machine Learning Fundamentals
-- Technical Problem Solving
-- Practical Learning and Development
-
-📄 **Internship Certificate:** [View Certificate (PDF)](./iGAP_Technologies_Python_Machine_Learning_Internship.pdf)
-
----
-
-## 🐍 2. Python & Machine Learning Internship
+## 🐍 1. Python & Machine Learning Internship
 
 **Organization:** iGAP Technologies Pvt. Ltd.
 
@@ -91,7 +61,37 @@ Gained practical exposure to Python development, web technologies, Machine Learn
 - Software Testing
 - Technical Problem Solving
 
-📄 **Internship Certificate:** [View Certificate (PDF)](./RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf)
+📄 **Internship Certificate:** [View Certificate (PDF)](./internship-certificates/iGAP_Technologies_Python_Machine_Learning_Internship.pdf)
+
+---
+
+## 🤖 2. Data Science & Artificial Intelligence Internship
+
+**Organization:** RacksonsIT Developers Private Limited
+
+- **Role:** Data Science & Artificial Intelligence Intern
+- **Type:** Industrial Training Internship
+- **Duration:** 01 June 2025 – 15 July 2025
+- **Certificate Date:** 15 July 2025
+- **Location:** Ichalkaranji, Maharashtra, India
+- **Domain:** Data Science & Artificial Intelligence
+
+### 📌 Internship Overview
+
+Successfully completed industrial training in Data Science and Artificial Intelligence at RacksonsIT Developers Private Limited.
+
+The training provided exposure to data science concepts, artificial intelligence fundamentals, data analysis, and practical technical problem-solving.
+
+### 🔍 Key Learning Areas
+
+- Data Science Fundamentals
+- Artificial Intelligence Concepts
+- Data Analysis
+- Machine Learning Fundamentals
+- Technical Problem Solving
+- Practical Learning and Development
+
+📄 **Internship Certificate:** [View Certificate (PDF)](./internship-certificates/RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf)
 
 ---
 
@@ -118,22 +118,6 @@ Gained practical exposure to Python development, web technologies, Machine Learn
 
 ---
 
-## 📂 Repository Structure
-
-```text
-certifications/
-│
-├── README.md
-│
-└── internship-certificates/
-    │
-    ├── RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf
-    │
-    └── iGAP_Technologies_Python_Machine_Learning_Internship.pdf
-```
-
----
-
 ## 🚀 Purpose
 
 This repository serves as a centralized portfolio of my internship experiences and industrial training achievements.
@@ -155,5 +139,3 @@ My goal is to apply the knowledge gained through these experiences to real-world
 ⭐ Thank you for visiting my repository!
 
 **Learning Through Experience. Growing Through Innovation.**
-
-*Note: This repository is intended for educational and professional portfolio purposes. All internship certificates belong to their respective issuing organizations.*
