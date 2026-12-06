@@ -1,56 +1,37 @@
 💼 Internship Certificates & Professional Training
 
-<p align="center">
-<img src="https://img.shields.io/badge/Internship-Portfolio-blue?style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/badge/Domain-Technical%20Training-purple?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
-</p>
+A collection of my internship experiences, industrial training programs, technical learning, and professional achievements in the fields of Data Science, Artificial Intelligence, Python Development, and Machine Learning.
 
-<p align="center">
-<b>Welcome to my Internship & Industrial Training Portfolio!</b>
-<br>
-A collection of my internship experiences, technical training, practical learning, and professional achievements.
-</p>
+Tagline: Learning Through Experience. Growing Through Innovation.
+
+This repository showcases my practical exposure to programming, software development, emerging technologies, and real-world technical learning through internship programs.
 
 👩‍💻 About Me
+
 Sanika Deepak Shinde
 
-🎓 Computer Science & Engineering Student
-🐍 Python Developer | 📊 Data Analytics Enthusiast | 💻 Software Developer
+Computer Science & Engineering Student | Python Developer | Data Analytics Enthusiast | Software Developer
 
-I am passionate about exploring new technologies, developing practical solutions, and continuously improving my technical skills through internships and hands-on learning experiences.
+Passionate about technology, programming, problem-solving, and continuously developing technical skills through practical experience and professional learning opportunities.
 
 🛠️ Technical Skills
+Programming Languages: Python, Java
+Data & Analytics: Data Science, Data Analysis, Data Preprocessing
+Artificial Intelligence: Machine Learning, AI Fundamentals
+Web Development: HTML, CSS, JavaScript, Bootstrap
+Frameworks: Flask
+Other Skills: Software Testing, Technical Problem Solving
+🏢 Internship & Industrial Training Certificates
+🤖 1. Data Science & Artificial Intelligence Internship
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-102230?style=flat-square" />
-<img src="https://img.shields.io/badge/Data_Science-4B8BBE?style=flat-square" />
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
-</p>
+Company: RacksonsIT Developers Private Limited
+Role: Data Science & Artificial Intelligence Intern
+Type: Industrial Training Internship
+Duration: 01 June 2025 – 15 July 2025
+Certificate Date: 15 July 2025
+Location: Ichalkaranji, Maharashtra, India
+Category: Data Science & Artificial Intelligence
 
-🏢 Internship & Industrial Training
-🤖 01. Data Science & Artificial Intelligence Internship
-
-<p>
-<img src="https://img.shields.io/badge/Domain-Data%20Science%20%26%20AI-blueviolet?style=flat-square" />
-<img src="https://img.shields.io/badge/Type-Industrial%20Training-blue?style=flat-square" />
-<img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
-</p>
-
-Details	Information
-🏢 Company	RacksonsIT Developers Private Limited
-💼 Role	Data Science & Artificial Intelligence Intern
-📅 Duration	01 June 2025 – 15 July 2025
-📜 Certificate Date	15 July 2025
-📍 Location	Ichalkaranji, Maharashtra, India
-🎯 Category	Data Science & Artificial Intelligence
 📌 Internship Overview
 
 Successfully completed an Industrial Training Internship in Data Science & Artificial Intelligence at RacksonsIT Developers Private Limited.
@@ -63,29 +44,19 @@ Artificial Intelligence Concepts
 Data Analysis
 Technical Problem Solving
 Practical Learning and Development
-📄 Certificate
+📄 Internship Certificate
 
-<p align="center">
-<a href="./RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf">
-<img src="https://img.shields.io/badge/View%20Certificate-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-</a>
-</p>
+View Data Science & AI Internship Certificate (PDF)
 
-🐍 02. Python & Machine Learning Internship
+🐍 2. Python & Machine Learning Internship
 
-<p>
-<img src="https://img.shields.io/badge/Domain-Python%20%26%20ML-yellow?style=flat-square" />
-<img src="https://img.shields.io/badge/Type-Technical%20Internship-blue?style=flat-square" />
-<img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
-</p>
+Company: iGAP Technologies Pvt. Ltd.
+Role: Python & Machine Learning Intern
+Duration: 12 June 2023 – 21 July 2023
+Certificate Date: 21 July 2023
+Location: Kolhapur, Maharashtra, India
+Category: Python & Machine Learning
 
-Details	Information
-🏢 Company	iGAP Technologies Pvt. Ltd.
-💼 Role	Python & Machine Learning Intern
-📅 Duration	12 June 2023 – 21 July 2023
-📜 Certificate Date	21 July 2023
-📍 Location	Kolhapur, Maharashtra, India
-🎯 Category	Python & Machine Learning
 📌 Internship Overview
 
 Successfully completed an internship focused on Python Programming and Machine Learning at iGAP Technologies Pvt. Ltd.
@@ -101,57 +72,53 @@ JavaScript
 Bootstrap
 Data Preprocessing
 Software Testing
-📄 Certificate
+📄 Internship Certificate
 
-<p align="center">
-<a href="./iGAP_Technologies_Python_Machine_Learning_Internship.pdf">
-<img src="https://img.shields.io/badge/View%20Certificate-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-</a>
-</p>
+View Python & Machine Learning Internship Certificate (PDF)
 
 📊 Internship Summary
-Sr. No.	Internship	Organization	Duration
-01	Python & Machine Learning	iGAP Technologies	2023
-02	Data Science & Artificial Intelligence	RacksonsIT Developers	2025
 
-<p align="center">
-<img src="https://img.shields.io/badge/Internships-2-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Organizations-2-purple?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Years-2023%20%7C%202025-orange?style=for-the-badge" />
-</p>
+The following table provides an overview of my completed internships and industrial training programs.
 
+Sr. No.	Internship	Organization	Duration	Domain
+1	Python & Machine Learning Internship	iGAP Technologies	12 Jun – 21 Jul 2023	Python & ML
+2	Data Science & AI Internship	RacksonsIT Developers	01 Jun – 15 Jul 2025	Data Science & AI
 🎯 Areas of Experience
-Technical Area	Skills
-🐍 Programming	Python, Java
-🤖 Artificial Intelligence	Machine Learning, AI Fundamentals
-📊 Data	Data Science, Data Preprocessing, Data Analysis
-🌐 Web Development	HTML, CSS, JavaScript, Bootstrap
-⚙️ Framework	Flask
-🧪 Development	Software Testing, Technical Problem Solving
-🚀 My Learning Journey
+Domain	Technologies & Skills
+Programming	Python, Java
+Data Science	Data Analysis, Data Preprocessing
+Artificial Intelligence	Machine Learning, AI Fundamentals
+Web Development	HTML, CSS, JavaScript, Bootstrap
+Frameworks	Flask
+Software Development	Software Testing, Problem Solving
 
-I believe that practical experience is an important part of technical growth.
 
-Through these internships and industrial training programs, I have developed a stronger understanding of programming, emerging technologies, real-world applications, and professional working environments.
+🎓 Skills Demonstrated
+Python Programming
+Machine Learning Fundamentals
+Data Science Concepts
+Artificial Intelligence Fundamentals
+Web Development
+Data Preprocessing
+Software Testing
+Technical Problem Solving
+Practical Technical Learning
+🚀 Purpose
 
-My goal is to continue learning, building innovative projects, and growing as a skilled software developer and technology professional.
+This repository serves as a centralized portfolio of my internship experiences and industrial training achievements.
 
-🔗 Connect With Me
+These experiences represent my commitment to continuous learning, improving programming skills, exploring emerging technologies, gaining practical industry exposure, and developing as a software developer.
 
-<p align="center">
-<a href="mailto:sanikadeepakshinde@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/sanikadshinde264">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/sanikadshinde264">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
+My goal is to apply the knowledge gained through these experiences to real-world projects and innovative technical solutions.
 
-<p align="center">
-⭐ <b>Thank you for visiting my Internship Certificates Repository!</b>
-<br>
-<i>Learning Today, Building Tomorrow.</i>
-</p>
+👤 Author
+
+Sanika Deepak Shinde
+
+📧 Email: sanikadeepakshinde@gmail.com
+💼 LinkedIn: linkedin.com/in/sanikadshinde264
+💻 GitHub: github.com/sanikadshinde264
+
+⭐ If you find this repository useful, feel free to explore my other projects and technical achievements.
+
+Learning Today, Building Tomorrow.
