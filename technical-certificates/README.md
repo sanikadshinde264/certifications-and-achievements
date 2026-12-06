@@ -172,7 +172,7 @@ Successfully cleared the CSS skill assessment, demonstrating foundational knowle
 
 ## 🔗 Connect With Me
 
-- **Email:** [sanikadeepak@gmail.com](mailto:sanikadeepak@gmail.com)
+- **Email:** [sanikadeepakshinde@gmail.com](mailto:sanikadeepakshinde@gmail.com)
 - **LinkedIn:** [linkedin.com/in/sanikadshinde264](https://linkedin.com/in/sanikadshinde264)
 - **GitHub:** [github.com/sanikadshinde264](https://github.com/sanikadshinde264)
 
