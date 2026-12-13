@@ -45,11 +45,12 @@ I gained practical exposure to Python development, web technologies, Machine Lea
 **RacksonsIT Developers Private Limited**, Ichalkaranji, Maharashtra, India
 
 - **Role:** Data Science & Artificial Intelligence Intern
-- **Type:** Industrial Training Internship
 - **Duration:** 01 June 2025 – 15 July 2025
 - **Certificate Date:** 15 July 2025
 
-This training covered data science concepts, data analysis, AI and Machine Learning fundamentals, and practical technical problem-solving.
+I gained practical exposure to data science concepts, data analysis, Artificial Intelligence, Machine Learning fundamentals and technical problem-solving.
+
+**Technologies:** Python, Data Analysis, Machine Learning, Artificial Intelligence
 
 📄 **[View Certificate](./RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf)**
 
