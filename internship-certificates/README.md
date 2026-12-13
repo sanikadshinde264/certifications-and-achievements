@@ -1,141 +1,78 @@
 # 💼 Internship Certificates & Professional Training
 
-Welcome to my **Internship Certificates & Professional Training** repository!
+> **Learning Through Experience. Growing Through Innovation.**
 
-This repository showcases my internship experiences, industrial training programs, technical learning, and professional achievements in **Python Development, Data Science, Artificial Intelligence, and Machine Learning**.
-
-**Tagline:** Learning Through Experience. Growing Through Innovation.
+This repository is a portfolio of my internship and industrial training certificates in **Python Development, Data Science, Artificial Intelligence and Machine Learning**.
 
 ---
 
 ## 👩‍💻 About Me
 
 **Sanika Deepak Shinde**
+Computer Science & Engineering Graduate | Python Developer | Data Analytics Enthusiast | Software Developer
 
-Computer Science & Engineering Student | Python Developer | Data Analytics Enthusiast | Software Developer
-
-Passionate about programming, technology, problem-solving, and developing practical technical skills through hands-on projects and professional learning experiences.
-
----
-
-## 🛠️ Technical Skills
-
-| Category | Technologies & Skills |
-|---|---|
-| Programming Languages | Python, Java |
-| Data Science | Data Analysis, Data Preprocessing |
-| Artificial Intelligence | Machine Learning, AI Fundamentals |
-| Web Development | HTML, CSS, JavaScript, Bootstrap |
-| Frameworks | Flask |
-| Other Skills | Software Testing, Debugging, Problem Solving |
+I am passionate about programming and problem-solving, and enjoy building practical skills through hands-on projects and professional training.
 
 ---
 
-# 🏢 Internship & Industrial Training Experience
+## 📊 Internship Summary
+
+| No. | Internship | Organization | Duration | Certificate |
+|---|---|---|---|---|
+| 1 | Python & Machine Learning | iGAP Technologies Pvt. Ltd. | 12 Jun 2023 – 21 Jul 2023 | [View Certificate](./iGAP_Technologies_Python_Machine_Learning_Internship.pdf) |
+| 2 | Data Science & Artificial Intelligence | RacksonsIT Developers Pvt. Ltd. | 01 Jun 2025 – 15 Jul 2025 | [View Certificate](./RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf) |
+
+---
 
 ## 🐍 1. Python & Machine Learning Internship
 
-**Organization:** iGAP Technologies Pvt. Ltd.
+**iGAP Technologies Pvt. Ltd.**, Kolhapur, Maharashtra, India
 
 - **Role:** Python & Machine Learning Intern
 - **Duration:** 12 June 2023 – 21 July 2023
 - **Certificate Date:** 21 July 2023
-- **Location:** Kolhapur, Maharashtra, India
-- **Domain:** Python Programming & Machine Learning
 
-### 📌 Internship Overview
+I gained practical exposure to Python development, web technologies, Machine Learning fundamentals, data preprocessing and software testing.
 
-Successfully completed an internship focused on Python Programming and Machine Learning at iGAP Technologies Pvt. Ltd.
+**Technologies:** Python, Flask, HTML, CSS, JavaScript, Bootstrap
 
-Gained practical exposure to Python development, web technologies, Machine Learning fundamentals, data preprocessing, and software testing.
-
-### 🔍 Technical Skills & Technologies
-
-- Python Programming
-- Machine Learning Fundamentals
-- Flask Framework
-- HTML and CSS
-- JavaScript
-- Bootstrap
-- Data Preprocessing
-- Software Testing
-- Technical Problem Solving
-
-📄 **Internship Certificate:** [View Certificate (PDF)](./iGAP_Technologies_Python_Machine_Learning_Internship.pdf)
+📄 **[View Certificate](./iGAP_Technologies_Python_Machine_Learning_Internship.pdf)**
 
 ---
 
 ## 🤖 2. Data Science & Artificial Intelligence Internship
 
-**Organization:** RacksonsIT Developers Private Limited
+**RacksonsIT Developers Private Limited**, Ichalkaranji, Maharashtra, India
 
 - **Role:** Data Science & Artificial Intelligence Intern
 - **Type:** Industrial Training Internship
 - **Duration:** 01 June 2025 – 15 July 2025
 - **Certificate Date:** 15 July 2025
-- **Location:** Ichalkaranji, Maharashtra, India
-- **Domain:** Data Science & Artificial Intelligence
 
-### 📌 Internship Overview
+This training covered data science concepts, data analysis, AI and Machine Learning fundamentals, and practical technical problem-solving.
 
-Successfully completed industrial training in Data Science and Artificial Intelligence at RacksonsIT Developers Private Limited.
-
-The training provided exposure to data science concepts, artificial intelligence fundamentals, data analysis, and practical technical problem-solving.
-
-### 🔍 Key Learning Areas
-
-- Data Science Fundamentals
-- Artificial Intelligence Concepts
-- Data Analysis
-- Machine Learning Fundamentals
-- Technical Problem Solving
-- Practical Learning and Development
-
-📄 **Internship Certificate:** [View Certificate (PDF)](./RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf)
+📄 **[View Certificate](./RacksonsIT_Data_Science_AI_Internship_Completion_Certificate.pdf)**
 
 ---
 
-# 📊 Internship Summary
+## 🛠️ Technical Skills
 
-| Sr. No. | Internship | Organization | Duration | Domain |
-|---|---|---|---|---|
-| 1 | Python & Machine Learning Internship | iGAP Technologies | 12 Jun – 21 Jul 2023 | Python & ML |
-| 2 | Data Science & AI Internship | RacksonsIT Developers | 01 Jun – 15 Jul 2025 | Data Science & AI |
-
----
-
-## 🎯 Skills Developed
-
-- Python Programming
-- Machine Learning Fundamentals
-- Data Science Concepts
-- Artificial Intelligence Fundamentals
-- Data Analysis and Preprocessing
-- Web Application Development
-- Software Testing and Debugging
-- Technical Problem Solving
-- Practical Project Development
-
----
-
-## 🚀 Purpose
-
-This repository serves as a centralized portfolio of my internship experiences and industrial training achievements.
-
-These experiences represent my commitment to continuous learning, improving programming skills, exploring emerging technologies, gaining practical exposure, and developing as a software developer.
-
-My goal is to apply the knowledge gained through these experiences to real-world projects and innovative technical solutions.
+| Category | Skills |
+|---|---|
+| **Programming Languages** | Python, Java |
+| **Data Science** | Data Analysis, Data Preprocessing |
+| **Artificial Intelligence** | AI Fundamentals, Machine Learning |
+| **Web Development** | HTML, CSS, JavaScript, Bootstrap, Flask |
+| **Other Skills** | Software Testing, Debugging, Problem Solving |
 
 ---
 
 ## 🔗 Connect With Me
 
-- **Email:** [sanikadeepakshinde@gmail.com](mailto:sanikadeepakshinde@gmail.com)
-- **LinkedIn:** [linkedin.com/in/sanikadshinde264](https://linkedin.com/in/sanikadshinde264)
-- **GitHub:** [github.com/sanikadshinde264](https://github.com/sanikadshinde264)
+- 📧 **Email:** [sanikadeepakshinde@gmail.com](mailto:sanikadeepakshinde@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/sanikadshinde264](https://linkedin.com/in/sanikadshinde264)
+- 🐙 **GitHub:** [github.com/sanikadshinde264](https://github.com/sanikadshinde264)
 
 ---
 
-⭐ Thank you for visiting my repository!
-
-**Learning Through Experience. Growing Through Innovation.**
+⭐ *Thank you for visiting my repository!*
